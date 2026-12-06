@@ -106,7 +106,7 @@ span {
         display: flex;
         flex-direction: column;
         gap: 0.5rem;
-        place-items: center;
+        align-items: center;
     }
     .attribution {
         padding: 2rem;
